@@ -18,7 +18,7 @@ One of the trickiest things about implementing chatbots is finding the right bal
 
 When creating your chatbots, you should aim for a bot that is easy to interact with without being creepy. Below are a few tips you can use to find this sweet spot. 
 
-**Create a character**
+*Create a character
 Inventing a character for your bot can add charm to interactions and encourage positive brand feelings. Characterization helps your bot stand out from others and can be a good way of promoting a standardized brand representation. 
 
 Characterization can also be a good way to make your bot welcoming while still being transparent about the fact that customers aren’t interacting with a live rep. This helps prevent feelings of betrayal if you need to transition to a live rep and can excuse quirks in interactions. 
