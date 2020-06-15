@@ -23,17 +23,17 @@ Inventing a character for your bot can add charm to interactions and encourage p
 
 Characterization can also be a good way to make your bot welcoming while still being transparent about the fact that customers aren’t interacting with a live rep. This helps prevent feelings of betrayal if you need to transition to a live rep and can excuse quirks in interactions. 
 
-**Make use of emoticons**
+### Make use of emoticons
 If you aren’t careful, bot interactions can come off as cold and robotic. To avoid this, you should consider adding emoticons to your bot responses. Emoticons can set the tone for an interaction, help clarify ambiguous responses, and build empathetic connections between customers and bot. 
 
 Incorporating emoticons can also be key to accurately respond to users. Many users are used to inserting emojis into their communications and some may even substitute emojis for words. If your bot cannot interpret the meaning of these icons it cannot formulate appropriate or relevant responses. 
 
-**Incorporate contextual information**
+### Incorporate contextual information
 A large part of human communication relies on context. A person’s response can mean completely different things depending on time, place, or cultural background. If you don’t attempt to account for context in your bot interactions you may inadvertently harm your customer relationships rather than improving them.
 
 One way of doing this is to apply customer demographic information to filter a bot’s options. For example, restricting idioms based on the region a customer’s IP comes from. This is especially important if you aren’t translating bot responses to match the language of your visitor.
 
-**Give your bot a memory**
+### Give your bot a memory
 One of the benefits of bots is that they can quickly access customer-specific information. Rather than wasting this opportunity and resetting every interaction with a customer that your chatbot has, give it a “memory”. This can include pulling information from customer profiles, purchase histories, or using response styles that a customer previously responded positively to. 
 
 If you apply information from previous interactions your bot can provide more relevant responses and foster ongoing customer relationships. For example, bots can ask if a user wants to resume a conversation that was recently abandoned rather than forcing them to reanswer questions. 
