@@ -1,6 +1,6 @@
 ![](https://pixabay.com/illustrations/chatbot-bot-assistant-support-icon-4071274/)
 ## What Is a Chatbot?
-A chatbot is a messaging application that uses AI to interact with users in a way that simulates live conversation. These applications are commonly used on websites, mobile applications, and social media in place of or as a supplement to human support and assistance.
+A chatbot is a messaging application that uses [artificial intelligence[(https://www.datamation.com/artificial-intelligence/top-artificial-intelligence-software.html) (AI) to interact with users in a way that simulates live conversation. These applications are commonly used on websites, mobile applications, and social media in place of or as a supplement to human support and assistance.
 
 Chatbots typically work by analyzing a user's input with Natural Language Processing (NLP) algorithms. This enables the bot to interpret the intent of the user’s words and to select or formulate an appropriate response based on pre-programmed templates and available information.
 ## Top AI Chatbot Use Cases
